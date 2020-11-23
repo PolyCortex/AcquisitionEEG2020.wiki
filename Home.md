@@ -10,14 +10,14 @@ The previous versions of the PolyCortex acquisition pipeline tended to depend on
 This year, we tried something different.
 
 **Contents**
-Technical Details for the Acquisition Pipeline
-Printed Circuit Board
-Instrumentation Amplifier
-Passive High Pass Filter
-Notch Filter
-Anti-Aliasing Filter
-Adder Circuit
-Power Supply
-Sampling Circuit
-Fabrication and Cost
+* Technical Details for the Acquisition Pipeline
+* Printed Circuit Board
+* Instrumentation Amplifier
+* Passive High Pass Filter
+* Notch Filter
+* Anti-Aliasing Filter
+* Adder Circuit
+* Power Supply
+* Sampling Circuit
+* Fabrication and Cost
 
