@@ -2,10 +2,8 @@ Since the sampling circuit needs the voltage to be above 0V to be able to sample
 
 
 ![schema-adder](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/schema-adder.png)
-
 Figure 10: Adder Schematic
 
 
 ![reponse-adder](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/reponse-adder.png)
-
 Figure 11: Adder Input (Blue), Adder Output (Green)
