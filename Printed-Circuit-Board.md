@@ -5,7 +5,10 @@ The prototype board is a 4-channel acquisition circuit which chains analog signa
 The electrode voltages have amplitudes in the µV range from single digits to triple digits. This means that with an analog pipeline of gain 1000, the signal should not exceed a 1V amplitude. This is good for digitalization because it means that the signal fits into the 0 – 3.3V range of microcontroller ADCs and that it won’t saturate the signal chain’s op amps, which are powered with ±3.3V.
 
 ![schema-prototype-board](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/schema-prototype-board.jpg)
+
 Figure 1: Planned Circuit for the Production Board
 
+
 ![schema-production-board](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/schema-complete-board.jpg)
+
 Figure 2: Circuit for the Prototype Board
