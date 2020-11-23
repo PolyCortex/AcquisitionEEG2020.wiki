@@ -2,21 +2,18 @@ The supply circuit for the prototype board is different from the supply circuit 
 For the prototype board, a battery circuit was used. This circuit is based on an LT3032-5 IC. It is powered with two 9V batteries in series with the ground in the middle. 
 
 
-![schema-supply-prototype](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/schema-supply-prototype.jpg)
-
+![schema-supply-prototype](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/schema-supply-prototype.png)
 Figure 12: Prototype Board Supply Circuit
 
 
 For the production board, a USB powered circuit is planned. It uses a buck converter with a charge pump inverter for the analog supply and a single buck converter for the digital supply. 
 
 
-![schema-supply-analog](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/schema-supply-analog.jpg)
-
+![schema-supply-analog](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/schema-supply-analog.png)
 Figure 13: Production Board Analog Supply Circuit
 
 
-![schema-supply-digital](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/schema-supply-digital.jpg)
-
+![schema-supply-digital](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/schema-supply-digital.png)
 Figure 14: Production Board Digital Supply Circuit
 
 
