@@ -4,10 +4,8 @@ After the initial amplification step, there may still be some differential DC co
 
 
 ![schema-highpass](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/schema-highpass.png)
-
 Figure 4: High-Pass Filter Schematic
 
 
 ![response-highpass](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/response-highpass.png)
-
 Figure 5: High-Pass Filter Response
