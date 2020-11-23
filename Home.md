@@ -6,7 +6,8 @@ The plan for this year was to include a microcontroller and a power circuit whic
 
 However, due to pandemic constraints, we were not able to integrate key components of the processing pipeline onto the board yet. This means the stand-alone board, which we call the production board, is not yet ready for a competition submission and we plan to submit it in April 2021. In the mean time, we submit a prototype board to the 2020 edition of the Fixed Challenge.
 
-**Contents**
+## Contents
+
 Here is our technical documentation for the acquisition board. If it is your first time here, we suggest you read them in order.s
 
 1. [Printed Circuit Board](https://github.com/PolyCortex/AcquisitionEEG2020/wiki/Printed-Circuit-Board)
