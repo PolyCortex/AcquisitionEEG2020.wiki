@@ -3,4 +3,10 @@ The instrumentation amplifier greatly amplifies differential signals but amplifi
 
 ![equation for instrumentation amplifier](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/eq-ai.jpg)
 
+
+![schema-ampli-instru](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/schema-ampli-instru.jpg)
+
+Figure 3: Instrumentation Amplifier Schematic
+
+
 In our first prototype, this configuration was found to significantly degrade the signal and so the circuit will need to be tweaked or the instrumentation amplifier circuit replaced with instrumentation amplifier ICs. 
