@@ -5,10 +5,8 @@ Since we intend to sample the signal at a frequency of 200 Hz, the bandwidth of 
 
 
 ![schema-lowpass](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/schema-lowpass.png)
-
 Figure 8: Low-Pass Filter Schematic
 
 
 ![response-lowpass](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/response-lowpass.png)
-
 Figure 9: Low-Pass Filter Response
