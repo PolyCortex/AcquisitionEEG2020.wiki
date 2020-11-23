@@ -4,10 +4,8 @@ The next filter filters the high amplitude common mode powerline signal which ma
 
 
 ![schema-notch](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/schema-notch.png)
-
 Figure 6: Notch Filter Schematic
 
 
 ![response-notch](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/response-notch.png)
-
 Figure 7: Notch Filter Response
