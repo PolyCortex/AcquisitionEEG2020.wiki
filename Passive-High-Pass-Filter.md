@@ -1,0 +1,13 @@
+After the initial amplification step, there may still be some differential DC component that needs to be removed from the signal. This is done with a passive high pass filter configured with a cut-off frequency of 0.5 Hz, which is just outside the EEG band. This filter is enough to filter the DC components event if it is of first order. 
+
+![equation-passive-highpass](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/equation-passive-highpass.jpg)
+
+
+![schema-highpass](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/schema-highpass.jpg)
+
+Figure 4: High-Pass Filter Schematic
+
+
+![response-highpass](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/response-highpass.jpg)
+
+Figure 5: High-Pass Filter Response
