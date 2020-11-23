@@ -5,7 +5,6 @@ The instrumentation amplifier greatly amplifies differential signals but amplifi
 
 
 ![schema-ampli-instru](https://raw.githubusercontent.com/wiki/PolyCortex/AcquisitionEEG2020/img/schema-ampli-instru.png)
-
 Figure 3: Instrumentation Amplifier Schematic
 
 
